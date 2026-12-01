@@ -63,7 +63,7 @@ def load_info():
     if len(members) != 4 or any(not m for m in members):
         sys.exit(
             f"请先把 {path} 里的 4 个姓名填全（第 1 位是组长）。\n"
-            '示例： "members": ["（组长）", "张三", "李四", "王五"]'
+            '示例： "members": ["张三", "李四", "王五", "赵六"]'
         )
     if ids and (len(ids) != 4 or any(not s for s in ids)):
         sys.exit(

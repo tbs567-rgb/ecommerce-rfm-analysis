@@ -120,7 +120,7 @@ para("基于 RFM 模型与 K-means 聚类的", font=HEI, size=20, bold=True, ali
 para("电商客户价值分析", font=HEI, size=20, bold=True, align="center", indent_chars=0, after=48)
 
 info = [("课程名称", "大数据技术"), ("项目类型", "数据分析与挖掘"),
-        ("小组成员", "（组长）、（成员二）、（成员三）、（成员四）"),
+        ("小组成员", "成员一、成员二、成员三、成员四"),
         ("学　　号", "　　　　　　　　　　　　　　"),
         ("班　　级", "　　　　　　　　　　　　　　"),
         ("指导教师", "　　　　　　　　　　　　　　")]
