@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-page-node-id="yU5do1AeJ6FmWWz4GGi6MQ">
+<head data-page-node-id="n7npXDLNhxWmFIbF8qRGVK">
+<meta charset="utf-8" data-page-node-id="pHvzb8j6iNO7BJ8UOhi4co">
+<title>大数据技术课程设计 · 使用说明</title>
+<style>
+  :root{
+    --ink:#1f2328; --muted:#57606a; --line:#d8dee4;
+    --bg:#fff; --soft:#f6f8fa; --blue:#0969da; --green:#1a7f37; --amber:#9a6700;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; padding:40px 20px 80px; background:var(--soft); color:var(--ink);
+    font:15px/1.75 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif;
+  }
+  .wrap{max-width:860px; margin:0 auto}
+  header{margin-bottom:28px}
+  h1{font-size:26px; margin:0 0 8px; font-weight:600; letter-spacing:-.3px}
+  .sub{color:var(--muted); font-size:14px}
+  .card{
+    background:var(--bg); border:1px solid var(--line); border-radius:10px;
+    padding:22px 26px; margin-bottom:18px;
+  }
+  h2{font-size:17px; margin:0 0 14px; font-weight:600; display:flex; align-items:center; gap:9px}
+  .num{
+    display:inline-flex; width:24px; height:24px; border-radius:6px; background:var(--blue);
+    color:#fff; font-size:13px; align-items:center; justify-content:center; font-weight:600;
+    flex-shrink:0;
+  }
+  h3{font-size:14px; margin:18px 0 8px; font-weight:600; color:var(--muted)}
+  code{
+    font-family:Consolas,"Courier New",monospace; font-size:13px;
+    background:#eff1f3; padding:2px 6px; border-radius:4px;
+  }
+  pre{
+    background:#0d1117; color:#e6edf3; padding:14px 16px; border-radius:8px;
+    overflow-x:auto; font:13px/1.6 Consolas,monospace; margin:10px 0;
+  }
+  pre .c{color:#8b949e}
+  pre .g{color:#7ee787}
+  table{width:100%; border-collapse:collapse; font-size:14px; margin:10px 0}
+  th,td{padding:9px 10px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+  th{background:var(--soft); font-weight:600; font-size:13px; color:var(--muted)}
+  td:first-child{white-space:nowrap}
+  .folder{
+    font-family:Consolas,monospace; font-size:13.5px; line-height:2;
+    background:var(--soft); border-left:3px solid var(--blue); border-radius:6px;
+    padding:14px 18px; margin:12px 0; overflow-x:auto; white-space:pre;
+  }
+  .tip{
+    background:#fff8e6; border-left:3px solid var(--amber); border-radius:6px;
+    padding:12px 16px; font-size:14px; margin:14px 0;
+  }
+  .ok{
+    background:#eaf7ee; border-left:3px solid var(--green); border-radius:6px;
+    padding:12px 16px; font-size:14px; margin:14px 0;
+  }
+  .steps{counter-reset:s; list-style:none; padding:0; margin:0}
+  .steps>li{
+    counter-increment:s; position:relative; padding:12px 0 12px 44px;
+    border-bottom:1px dashed var(--line);
+  }
+  .steps>li:last-child{border-bottom:none}
+  .steps>li::before{
+    content:counter(s); position:absolute; left:0; top:12px;
+    width:26px; height:26px; border-radius:50%; background:#e7f0fb; color:var(--blue);
+    display:flex; align-items:center; justify-content:center; font-size:13px; font-weight:600;
+  }
+  .grid{display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:14px 0}
+  .kpi{background:var(--soft); border-radius:8px; padding:14px 16px}
+  .kpi .v{font-size:21px; font-weight:600; letter-spacing:-.3px}
+  .kpi .l{font-size:12px; color:var(--muted); margin-top:2px}
+  footer{text-align:center; color:var(--muted); font-size:13px; margin-top:34px}
+  @media(max-width:640px){.grid{grid-template-columns:1fr} body{padding:24px 14px 60px}}
+</style>
+</head>
+<body data-page-node-id="GKdcwptyi4UARrUzbfkHPh">
+<div class="wrap" data-page-node-id="dKUnGzqtBKoAnmmLzkKVV4">
+
+<header data-page-node-id="re9adfUVWj0sCj234CNm3M">
+  <h1 data-page-node-id="FS0lvB53DZQ3CBBKNWRaJn">基于 RFM 与 K-means 的电商客户价值分析</h1>
+  <div class="sub" data-page-node-id="CIDC1Ak3YysTEUMBCt2nZX">《大数据技术》课程设计 ｜ Hadoop HDFS + Spark + MySQL + Streamlit ｜ 提交包使用说明</div>
+</header>
+
+<div class="card" data-page-node-id="XheFXB77cnKJ8LTdhjj9HY">
+  <h2 data-page-node-id="dieECaOD9tWr4puepzSTbh"><span class="num" data-page-node-id="MNy5bDwpYEO3wPrkKitOb6">i</span>这个包里有什么</h2>
+  <div class="folder" data-page-node-id="OvurgYvabbw8Y3bJeuiXb2">bigdata_course_project/
+├── 00_readme.html    ← 你正在看的这一页
+├── 01_materials/     提交材料：报告 Word/PDF、答辩 PPT、演示录屏、源码 zip
+├── 02_demo/          演示：静态看板网页 + 录屏，双击即看，不装任何东西
+└── 03_runtime/       运行环境：完整可跑，4.1 GB，含 Python/Hadoop/Spark/MySQL</div>
+  <p style="margin:14px 0 0;color:var(--muted);font-size:14px" data-page-node-id="1dHnQvIzLQzbThHhPtKIGR">
+    如果只想看效果，打开 <b data-page-node-id="RTH1FZfBwUmTDCBPqxXJUS">02_demo</b> 就够了；要验证大数据链路，进 <b data-page-node-id="T8FHmiFvKceo5AAQliUX1C">03_runtime</b>。
+  </p>
+</div>
+
+<div class="tip" style="background:#fdecea;border-left-color:#d1242f" data-page-node-id="BdVzu5xZ5aLIuP47gqxxI3">
+  <b data-page-node-id="h2KLnbCtpW6AzPa8HB5YbG">重要：整个文件夹必须放在纯英文路径下。</b>
+  例如 <code data-page-node-id="JoTBWVbR75v4GlJDfbE39u">D:\bigdata_course_project</code> 可以，
+  <code data-page-node-id="u0OByBrErjd8dTV3d2JcMm">D:\课设\提交包</code> 会让内置的 MySQL 启动失败
+  （MySQL 8.0 不认识中文路径）。各级目录名只能含英文、数字、下划线。
+  <br><br>
+  好消息：不需要改任何配置。放 C 盘、D 盘、E 盘、U 盘都行，放到多深都行，
+  所有脚本都按“自己所在的目录”找文件。万一路径不对，双击
+  <code>03_runtime\0_start_mysql.bat</code> 会直接用中文提示你哪里不行。
+  <br><br>
+  换电脑或换盘后第一次运行，脚本会自动修正内置 Python 的路径。如果仍然出现
+  <code>did not find executable at ...python_runtime\python.exe</code>，
+  双击 <code>03_runtime\_一键修复.bat</code> 即可，它只改一行配置，不动数据。
+</div>
+
+<div class="card" data-page-node-id="Jyl0gsxw79jHKshaDcxvBG">
+  <h2 data-page-node-id="Rs6QVJWrpDQ6cCCHL2dkYl"><span class="num" data-page-node-id="1VjeirVVfmAbB5Ey7kTIEP">1</span>先看效果（30 秒，零安装）</h2>
+  <p style="margin-top:0" data-page-node-id="IK1OWJAUF6VJMg2lNLaOet">进入 <code data-page-node-id="JTVkgtLciIhwNB5X8AGlpi">02_demo</code>，双击：</p>
+  <table data-page-node-id="jlRnCcsutuhEB5ejfrxKm8">
+    <tr data-page-node-id="WgCBLEGB28IHGys7suKgJL"><th data-page-node-id="beFKvqnEyYbOnNQfOJn738">文件</th><th data-page-node-id="77QJU3SExMMEhbIo5NUQ24">内容</th></tr>
+    <tr data-page-node-id="Pltw8DSvbqcd8zuDwxZuln"><td data-page-node-id="7Ac6gvhahj2IcGNNkuJ1ka"><code data-page-node-id="EHhmcyLm1yCHFgFmJQDdsc">客户价值分析看板.html</code></td><td data-page-node-id="UVYASyLHHk4OrFBvCqWTHb">12 张交互图表，Plotly 已内嵌，断网也能打开，可缩放悬停</td></tr>
+    <tr data-page-node-id="ZgcJdjtqmOM2pd76hmdNTd"><td data-page-node-id="sElIhgarLlPNj1VHMM3AdX"><code data-page-node-id="8o1dEJQkd5Z3mqAKJxqXAz">演示录屏.mp4</code></td><td data-page-node-id="XrivwnsE9SQPnTB3kpR1hT">55 秒，展示 Streamlit 三页面的实际运行</td></tr>
+    <tr data-page-node-id="1e9141J1kKK65xbFf1k1HG"><td data-page-node-id="7HYNHVySqOBNQAGJkZQfDj"><code data-page-node-id="Mhadzx8J6UG77rwSHjQmS3">01_销售概览.png</code> 等</td><td data-page-node-id="Rs52ouX5capL1sUYO9qpZH">三张系统截图，答辩 PPT 里也用到了</td></tr>
+  </table>
+</div>
+
+<div class="card" data-page-node-id="msFnowF3ZO9atOMERDMcOx">
+  <h2 data-page-node-id="AeiaLuAsocUU96RQ59anTF"><span class="num" data-page-node-id="WJ8jOd8xmGNbSHpjX7UDBC">2</span>验证大数据链路（5 步，约 20 分钟）</h2>
+  <p style="margin-top:0;color:var(--muted);font-size:14px" data-page-node-id="Pes7GKGqdCzxQGeUmcRWoo">
+    全部在 <code data-page-node-id="YETFRUvBGJCJJCGpuexGND">03_runtime</code> 里操作。<b data-page-node-id="D6mfCF38EDpHBXTNW1WblF">不需要安装 Python、Java、Hadoop、Spark、MySQL</b>，全部已内置。
+  </p>
+  <ol class="steps" data-page-node-id="kZikcXGAgnKjcKFlNPzAMH">
+    <li data-page-node-id="a8zBu8Sdhl11e5hZ3CCDtM">
+      <b data-page-node-id="xrJqJiTrlfdyFovQSzsBxN">启动数据库</b> —— 双击 <code data-page-node-id="ATS1Lk3j8VI8gpYdgirUhc">0_start_mysql.bat</code><br data-page-node-id="AQdPyx1ufULZ0pTPA4O7wy">
+      <span style="color:var(--muted);font-size:14px" data-page-node-id="JpDoALiYEMt83ObCeGAzG2">等它打印 <code data-page-node-id="PBnLDYrDPTampSxDjfBrgd">[OK] MySQL 已就绪：127.0.0.1:3307</code> 和四张表的行数。这个黑窗口最小化即可，关掉数据库就停了。</span>
+    </li>
+    <li data-page-node-id="fIWgyFnQp7QsNCcUw1s8hZ">
+      <b data-page-node-id="dq3IhXA9R2Ln8DTLZfaxhV">启动 HDFS</b> —— 双击 <code data-page-node-id="OhNdT7giCxAE3uHFdMKQQI">1_start_hdfs.bat</code><br data-page-node-id="BrktAXgaLYdB1n7VlbsjGU">
+      <span style="color:var(--muted);font-size:14px" data-page-node-id="aCPIq6MlNoDFyTF7XKPryF">等 25 秒，看到 <code data-page-node-id="JAC3kFdbE4JRsGoSlcAO6G">NameNode</code> 和 <code data-page-node-id="pCZwg7PhuzchStFETFR1JG">DataNode</code> 两个进程即成功。浏览器可访问 <code data-page-node-id="6EBOtAOZYl3AstwTZjf2JQ">localhost:9870</code> 查看 HDFS 文件。</span>
+    </li>
+    <li data-page-node-id="K7P3zmfQphcIjcAzFriJ59">
+      <b data-page-node-id="mRVseIpAZyk1AkM2t9Ofy2">Spark 冒烟测试</b> —— 双击 <code data-page-node-id="iJQMI6jwO5BVk4JXXSCTnw">2_spark_smoketest.bat</code><br data-page-node-id="QZpevKAWehPWQCC5ZghpRi">
+      <span style="color:var(--muted);font-size:14px" data-page-node-id="OGnIYTdUpdiSPQ11ur3Gzh">约 1 分钟，看到下面两行即证明 HDFS + Spark 打通：</span>
+      <pre data-page-node-id="8HI4S7aWmjom8gdMzuLb1m"><span class="g" data-page-node-id="d7oDy4Yg3XCsuvGFKRsBE2">[SMOKE] HDFS CSV rows = 541909  (expect 541909)
+[SMOKE] PASS</span></pre>
+    </li>
+    <li data-page-node-id="cuLEiyBCD1GhmhjPMnhjd4">
+      <b data-page-node-id="HdTVfB9QjgEh5RJ6mMzEhL">完整 ETL</b> —— 双击 <code data-page-node-id="5yOhnBpDrLSQErnNwGc9Fj">3_run_full_etl.bat</code><br data-page-node-id="sbujjycl7JL4GObwKf7Ez8">
+      <span style="color:var(--muted);font-size:14px" data-page-node-id="8GB1LKXhLFBNc4NCv1FmTS">约 5–15 分钟。Spark 从 HDFS 读原始数据，完成清洗、月度/商品/国家聚合、RFM 计算，再通过 JDBC 写回 MySQL。每条对账显示 <code data-page-node-id="HkbVTljHkkgDqTkIW03uGO">OK</code> 即为成功。</span>
+    </li>
+    <li data-page-node-id="LPRmmO9Zitfmias56CjtSH">
+      <b data-page-node-id="ibTKnBNFYAbUDt4db86G7T">交互网页</b> —— 双击 <code data-page-node-id="ScF6qmDFoPyhBbf7xIlH2W">6_open_streamlit.bat</code><br data-page-node-id="mDRPDJniu60MeOnGDKLsZQ">
+      <span style="color:var(--muted);font-size:14px" data-page-node-id="kStiGbivBRewDvsfpp8Zw9">浏览器自动打开 <code data-page-node-id="WYc2Po6YscmEycUvHveEcj">localhost:8501</code>，三个页面：销售概览、客户价值分析、客户分群。支持日期/国家/RFM/客户/分群多维筛选与 CSV 导出。</span>
+    </li>
+  </ol>
+  <div class="tip" data-page-node-id="tvcyoi3lwAyhFDKrl7CNk1">
+    <b data-page-node-id="cDbBuGMPMMZna55aR0oinM">验证完记得停：</b>双击 <code data-page-node-id="hoKbFUAu3lWOxyHv2Tup1S">9_stop_hdfs.bat</code> 停止 HDFS；数据库直接关掉那个最小化的窗口。
+  </div>
+</div>
+
+<div class="card" data-page-node-id="n7wIqMiCH8BGoQSXOGZcy1">
+  <h2 data-page-node-id="ufPF8CkBrMaxhsLMEP7ws2"><span class="num" data-page-node-id="mY7Vcvf3OjM48qBB2OTqHj">3</span>核心结论（答辩速查）</h2>
+  <div class="grid" data-page-node-id="b9nZwuhFhpp28Qo9DnHBru">
+    <div class="kpi" data-page-node-id="jnnzDTotgLJcc5JdDjXhTh"><div class="v" data-page-node-id="QqIMDfpAj40fYPQmbCx0c7">541,909</div><div class="l" data-page-node-id="lDxAbT9CBLJR9zFq40uCJr">原始交易记录</div></div>
+    <div class="kpi" data-page-node-id="MSaYDxUxB6lAXSjajA0R7X"><div class="v" data-page-node-id="G0vZSAw0elgHWf1wj85cPP">4,334</div><div class="l" data-page-node-id="1vntS1SCgWKbGkuv1PlPCm">有效客户数</div></div>
+    <div class="kpi" data-page-node-id="roFGHuvDZbr5NdCT4uGzXl"><div class="v" data-page-node-id="WABoH8sgLgB5yCOWvH0JS0">£8,737,227</div><div class="l" data-page-node-id="pLrcg7EfFC2sh59o3b4xsi">总销售额</div></div>
+    <div class="kpi" data-page-node-id="NJ8sBP8n2kUoLTovqhulNh"><div class="v" data-page-node-id="QjiCjbLTA02U9tSgVSAzdY">74.58%</div><div class="l" data-page-node-id="lThRX0bxRBIPEAuKEFLlZ4">前 20% 客户贡献</div></div>
+  </div>
+  <table style="margin-top:16px" data-page-node-id="QGGfc1bGAZBF3eqQ8IYvlD">
+    <tr data-page-node-id="oAvhwjXQTkC0l7ASfEtvwT"><th data-page-node-id="OZkwyYiBqxvKHfZ45B40K8">客户群</th><th data-page-node-id="R0k3AcUdJ2iHkakKiRGGJa">人数</th><th data-page-node-id="HHGFTuNVqGyitTTlzA6Psa">占比</th><th data-page-node-id="ihtxaalR03aglzfrX6WaNI">销售额贡献</th></tr>
+    <tr data-page-node-id="0OHAfA3cQmHrlzTWMwdS95"><td data-page-node-id="ZDVHoNI4bDslWn7Wf7xvhp">重要价值客户</td><td data-page-node-id="Mrb8dBBaCHOrhsWNr42pRA">748</td><td data-page-node-id="t2HLQNCvmN63OxeTHP2hAx">17.26%</td><td data-page-node-id="9pJU2woLHfH4VunGpS1kjQ"><b data-page-node-id="Dj9maIX5cTArjAhDDqfcdQ">67.81%</b></td></tr>
+    <tr data-page-node-id="VJbNXAUKUbKssL4GEt2Mnj"><td data-page-node-id="1nj06AewrAKjEPgjjRGYAx">一般发展客户</td><td data-page-node-id="FJMJ4QLaiMAtPpJvvPm7bR">1,710</td><td data-page-node-id="aGtzln4BxxnPWDFs3gI1g2">39.46%</td><td data-page-node-id="9Y2aqPv7JaGArT2plt7vak">24.49%</td></tr>
+    <tr data-page-node-id="3IqJ8XaRBK01th0nDtLGWB"><td data-page-node-id="UKsLkpzKF1Appe9AX2RgkP">一般挽留客户</td><td data-page-node-id="z85sTqLlr5pVa5ecfqCynE">1,876</td><td data-page-node-id="2nrPHq0TkjiDOHmGnZcj63">43.29%</td><td data-page-node-id="DMvGQFS1opO8H1yrL0W1du">7.70%</td></tr>
+  </table>
+  <p style="margin:12px 0 0;color:var(--muted);font-size:14px" data-page-node-id="Ke12nayxrxNYOxkeRIaqFm">
+    聚类方案 k=3，轮廓系数 0.3387（肘部法与轮廓系数同时指向 k=3）。
+  </p>
+</div>
+
+<div class="card" data-page-node-id="6aduSb7N5f7OP5Smix9GqS">
+  <h2 data-page-node-id="PLpQOoJWusNtSVD3gMp4dS"><span class="num" data-page-node-id="ZfHF2q8t4eASBXPv28QLcG">4</span>可能遇到的问题</h2>
+  <table data-page-node-id="zezxh3sF4qZstVhwjNHp1n">
+    <tr data-page-node-id="nsDLjA7CskStCnozochavl"><th data-page-node-id="TUlBYV20Z3qWhM1IiFsRBV">现象</th><th data-page-node-id="MHRS5RsaYfxLfo9ppNleA9">原因与处理</th></tr>
+    <tr data-page-node-id="BGyB5DQE7H1xAQ5RM180JU">
+      <td data-page-node-id="JvXsCqbPwC13buhLFpIbaU">双击 bat 窗口一闪而过</td>
+      <td data-page-node-id="cYwi0Ni1IRWf0qCel0GNI1">通常是路径里有特殊字符。请把整个文件夹放在纯英文路径下，例如 <code data-page-node-id="FgUJCB8UYCp7XFnjrDKbwa">D:\course_project</code>，不要放在中文或带空格的目录。</td>
+    </tr>
+    <tr data-page-node-id="QK7tpLcCPRIPIJ6G3EjNld">
+      <td data-page-node-id="6nMIrxErmpaUjDHexTEr0Z">0_start_mysql 报端口占用</td>
+      <td data-page-node-id="UFGFDYJWf7bm3lvjFrouzL">3307 已被占用。可能上次没关干净，在任务管理器结束 <code data-page-node-id="jPZcQDAZb4H9S2FO2c9KXy">mysqld.exe</code> 后重试。</td>
+    </tr>
+    <tr data-page-node-id="rBwCoP8qNEM8TNtHAFszUU">
+      <td data-page-node-id="8o2fYoOL1s2PhoprdPPZ6B">HDFS 起不来</td>
+      <td data-page-node-id="vInVxDFGqEDWNNvUORTfiU">先双击 <code data-page-node-id="wz7Bv8E4xmWIMWVZgK3pp9">9_stop_hdfs.bat</code> 清掉残留进程，再双击 <code data-page-node-id="hzjFaLoPRsYa9iX8DjeR2T">1_start_hdfs.bat</code>。9870 端口被占时也会失败。</td>
+    </tr>
+    <tr data-page-node-id="NTqBgyW1wNeLOrd9TC9qlo">
+      <td data-page-node-id="dpVE6SvZG3HrtPA7p33xE0">Streamlit 页面提示连不上数据库</td>
+      <td data-page-node-id="lPhjw9iqRRWt4i8GLlgRLX">数据库没启动。先跑 <code data-page-node-id="RjRMdzkhLug1BEUN6DB9yk">0_start_mysql.bat</code>，看到 OK 再打开网页。</td>
+    </tr>
+    <tr data-page-node-id="V5WTkl03e1oDGQwBrszYd1">
+      <td data-page-node-id="uqHYSyN4KzPnZEZOBSEOmD">数据被我改坏了想恢复</td>
+      <td data-page-node-id="grLZrMNu22VYBK8rAi3Avf">双击 <code data-page-node-id="uHVbhxnljSxxVrnWpU9LXI">5_restore_mysql.bat</code>，会用 <code data-page-node-id="LwextGUB68kgO7FlBISbnj">db_backup</code> 里的备份重建四张表（约 1 分钟）。</td>
+    </tr>
+    <tr>
+      <td>报 <code>did not find executable at ...python_runtime\python.exe</code></td>
+      <td>换电脑或换盘后，内置 Python 的配置还指向旧路径。双击 <code>03_runtime\_一键修复.bat</code>，它会按当前位置重写配置；也可以重跑任意一个 bat，脚本会自动修正。</td>
+    </tr>
+    <tr>
+      <td>报 <code>fatal error in launcher: Unable to create process ... streamlit.exe</code></td>
+      <td>这是打包时生成的 exe 里写死了旧机器路径，和 Python 本身无关。启动脚本已改成 <code>python -m streamlit</code>，重跑 <code>6_open_streamlit.bat</code> 即可；不要直接双击 <code>python_env\Scripts\streamlit.exe</code>。</td>
+    </tr>
+  </table>
+</div>
+
+<div class="card" data-page-node-id="b7qU0Xj6WymN12QSElTFzP">
+  <h2 data-page-node-id="rtzXCIxFGYVILvOgG01EOd"><span class="num" data-page-node-id="w1osTiz3qzNclJDEPbgIVV">5</span>技术栈与合规说明</h2>
+  <table data-page-node-id="DihyfEqTHt8rZlxdVKTFqE">
+    <tr data-page-node-id="zdXxrCh5rLW3ygC69w8DqG"><th data-page-node-id="3AeLatb3QVITLwVBDnfKPw">组件</th><th data-page-node-id="Wmg87itJB8kq9sNBQLfreD">版本</th><th data-page-node-id="ImbAZHTCtaCxEeVj0gj6cL">许可</th></tr>
+    <tr data-page-node-id="zkkYg5HuMQQEa8ECfxMUPu"><td data-page-node-id="06W7B4EEzWJUlGk2FzDk25">Hadoop</td><td data-page-node-id="hiRTDcvlzp0wBbh3Gki2ZI">3.3.6</td><td data-page-node-id="bDP6vIjOG9exD1vE2KnJmA">Apache License 2.0</td></tr>
+    <tr data-page-node-id="FRb7lGoKEnYABbk2OqNiAp"><td data-page-node-id="J6ZI4OEbhZfwpAVVhI3Je2">Spark</td><td data-page-node-id="5kKcQLHEs2gaNmeZRJbC3I">4.3.0 (PySpark)</td><td data-page-node-id="Ki6CpI51gZT33CFBOS836T">Apache License 2.0</td></tr>
+    <tr data-page-node-id="WdOCvEA4ERuG22XIwnpLIG"><td data-page-node-id="S7Nwl9R58mv8VYknJJaaNu">JDK</td><td data-page-node-id="YtHJKSbN3YLHHCq3g9oVuv">Temurin 11 / 17</td><td data-page-node-id="X0YQZwHDOnrbBwFfXvanvH">GPL v2 + Classpath Exception</td></tr>
+    <tr data-page-node-id="dqFkHEta32oHCjkkc6MfY5"><td data-page-node-id="x120KGwzD225IZY32dG1UY">MySQL</td><td data-page-node-id="h6NJ8DlJh3nsa4624xRdwp">8.0.38 Community</td><td data-page-node-id="Ep8dsgB0lhdlBGdCE2OC9o">GPL v2</td></tr>
+    <tr data-page-node-id="xUhpNVGH4GMEtRZeQWQW4W"><td data-page-node-id="Ph5prYyHUWVo0YaI9iiJN8">Python</td><td data-page-node-id="ikydsInSJ8emsOKi1QaZh7">3.13</td><td data-page-node-id="WvheREkA3btRzqmDTa0CBn">PSF License</td></tr>
+    <tr data-page-node-id="Q01VtA1bFYMcPxhYWt7l3D"><td data-page-node-id="MhmihCo2O6yE7P16MVWMWn">Streamlit / Plotly / scikit-learn</td><td data-page-node-id="bfBleV3hg2KBnJhnmQiAPi">1.67 / 7.1 / 1.9</td><td data-page-node-id="WM83P1UBpTzPO8pkj5ydhr">Apache 2.0 / MIT / BSD</td></tr>
+  </table>
+  <div class="ok" data-page-node-id="Yjp8Jl5BDBUMGB19BwRPZH">
+    全部为开源或社区版组件，<b data-page-node-id="Fw1OqHGyiMol0AJ1o52Rej">无任何商业授权依赖</b>。数据集为 UCI Machine Learning Repository
+    公开数据（CC BY 4.0），仅用于教学演示。
+  </div>
+</div>
+
+<footer data-page-node-id="6sCYRrgbweW3uXyXH7uWhz">
+  打包时间 2026-11-21 ｜ 如遇问题请对照 <code data-page-node-id="GqytbAstGyzre8e54hLy7x">03_runtime/部署与启动说明.md</code>
+</footer>
+
+</div>
+</body>
+</html>

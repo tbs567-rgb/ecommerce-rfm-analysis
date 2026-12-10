@@ -1,26 +1,16 @@
 # ============================================================
-#  大数据运行时（自带二进制，不进仓库）
-#  bigdata 2.5 GB / python_env 1.4 GB / python_runtime 52 MB / dbeaver-ce 198 MB
+#  运行时二进制 —— 体积过大，clone 后按文档自行下载/生成
+#  bigdata 2.5 GB ｜ python_env 1.4 GB ｜ mysql_portable 550 MB
+#  python_runtime 52 MB ｜ db_backup 118 MB ｜ ecommerce_rfm/data 134 MB
 # ============================================================
-/bigdata/
-/python_env/
-/python_runtime/
-/dbeaver-ce/
-/mysql_portable/
-
-# 本地一次性脚本（构建提交包 / 路径迁移，含本机绝对路径，不进仓库）
-/_build_package.py
-/_make_portable.py
-/.streamlit/
-
-# 数据库备份（118 MB 二进制转储，用 5_restore_mysql.bat 在本地生成）
-/db_backup/
-
-# 原始与中间数据（134 MB）——见 ecommerce_rfm/docs/数据获取说明.md 自行下载
-/ecommerce_rfm/data/
-
-# 打包产物（运行 package.py 可重新生成）
-/提交材料/
+/03_runtime/bigdata/
+/03_runtime/python_env/
+/03_runtime/python_runtime/
+/03_runtime/mysql_portable/
+/03_runtime/dbeaver-ce/
+/03_runtime/db_backup/
+/03_runtime/_portable_fix_backup/
+/03_runtime/ecommerce_rfm/data/
 
 # ============================================================
 #  Python
@@ -54,6 +44,3 @@ desktop.ini
 logs/
 /tmp/
 .tmp*/
-
-# 已废弃：路径迁移一次性脚本（改由启动时自动定位）
-/ecommerce_rfm/scripts/15_fix_paths.py

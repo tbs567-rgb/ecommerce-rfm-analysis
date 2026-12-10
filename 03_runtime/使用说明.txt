@@ -1,0 +1,39 @@
+换机修复补丁（2026-12-07）
+==========================
+
+症状
+----
+换到别的电脑（或换到别的盘）后双击 3_run_full_etl.bat，窗口里出现：
+
+    did not find executable at 'D:...\python_runtime\python.exe': ??????
+
+原因
+----
+Python 环境是 venv 形式，它把“基础解释器”的绝对路径写在了
+python_env\pyvenv.cfg 里。这条路径是制作时那台电脑的，换机后不存在，
+所以 python.exe 一启动就失败，退出码 103。
+
+怎么修（30 秒）
+--------------
+1. 把本压缩包里的所有文件解压，覆盖到 03_runtime 根目录
+   （就是有 0_start_mysql.bat 的那一层）。
+2. 双击 _一键修复.bat，看到 [OK] 修复完成 即可。
+3. 重新双击 3_run_full_etl.bat。
+
+不想覆盖文件，也可以手工改
+------------------------
+用记事本打开 python_env\pyvenv.cfg，把 home 和 executable 两行改成当前路径：
+
+    home = <解压目录>\03_runtime\python_runtime
+    executable = <解压目录>\03_runtime\python_runtime\python.exe
+
+例如包在 E:\bigdata_course_project\03_runtime，就写
+    home = E:\bigdata_course_project\03_runtime\python_runtime
+
+注意
+----
+1. 原包必须包含 python_runtime 目录（约 58 MB）。若 _一键修复.bat 提示
+   找不到 python_runtime\python.exe，说明打包时漏了这个目录。
+2. 本补丁同时修了 HDFS 启动脚本的“假 OK”：以前 NameNode 没起来也会打印
+   [OK]，现在会明确报 [失败] 并说明原因。
+3. 路径仍须是纯英文、无空格。
